@@ -5,7 +5,7 @@ import { useCart } from "./hooks/useCart";
 import { useState } from "react";
 import Guitars from "./pages/Guitars";
 import Cart from "./pages/Car";
-import Home from "./pages/home";
+import Home from "./pages/HomeTemp";
 
 function App() {
   // State
